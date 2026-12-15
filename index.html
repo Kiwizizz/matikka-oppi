@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matikan Muistikortit - 9. luokka</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>9. Luokan Matikan Kaavat</h1>
+            <p>Valtakunnallisen kokeen kertaus</p>
+        </header>
+
+        <main>
+            <div id="flashcard" class="flashcard">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <span class="card-category" id="card-category">Kategoria</span>
+                        <div class="card-content" id="card-question">Ladataan kysymystä...</div>
+                        <span class="flip-hint">Käännä kortti klikkaamalla</span>
+                    </div>
+                    <div class="card-back">
+                        <span class="card-category">Vastaus / Kaava</span>
+                        <div class="card-content" id="card-answer">Ladataan vastausta...</div>
+                        <span class="flip-hint">Käännä takaisin</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="progress-info">
+                Kortti <span id="current-index">1</span> / <span id="total-cards">0</span>
+            </div>
+
+            <div class="controls">
+                <button id="prev-btn" class="app-btn secondary">Edellinen</button>
+                <button id="shuffle-btn" class="app-btn">Sekoita pakka</button>
+                <button id="next-btn" class="app-btn">Seuraava</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
