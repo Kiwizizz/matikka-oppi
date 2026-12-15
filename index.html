@@ -3,17 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Matikan Muistikortit - 9. luokka</title>
+    <title>Matikan Muistikortit & Muistiinpanot</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="app-container">
         <header>
             <h1>9. Luokan Matikan Kaavat</h1>
-            <p>Valtakunnallisen kokeen kertaus</p>
+            <p>Muistikortit ja muistiinpanot</p>
         </header>
 
-        <main>
+        <!-- Päänäkymä: Muistikortit -->
+        <main id="flashcard-section">
             <div id="flashcard" class="flashcard">
                 <div class="card-inner">
                     <div class="card-front">
@@ -35,10 +36,32 @@
 
             <div class="controls">
                 <button id="prev-btn" class="app-btn secondary">Edellinen</button>
-                <button id="shuffle-btn" class="app-btn">Sekoita pakka</button>
+                <button id="shuffle-btn" class="app-btn">Sekoita</button>
                 <button id="next-btn" class="app-btn">Seuraava</button>
             </div>
         </main>
+
+        <!-- Muistiinpanot-osio (Piirtäminen & Kirjoittaminen) -->
+        <section class="notes-section">
+            <h2>Omat muistiinpanot & Luvut</h2>
+            <div class="notes-tabs">
+                <button id="tab-write" class="tab-btn active">Kirjoita</button>
+                <button id="tab-draw" class="tab-btn">Piirrä (Vapaa)</button>
+            </div>
+
+            <!-- Kirjoitusmuistiinpanot -->
+            <div id="write-container" class="note-container">
+                <textarea id="notes-textarea" class="app-input" placeholder="Kirjoita kaavoja, laskuja tai muistiinpanoja tähän... (tallentuu automaattisesti)"></textarea>
+            </div>
+
+            <!-- Piirustusmuistiinpanot -->
+            <div id="draw-container" class="note-container hidden">
+                <div class="canvas-tools">
+                    <button id="clear-canvas" class="app-btn danger small">Tyhjennä piirros</button>
+                </div>
+                <canvas id="draw-canvas" width="450" height="250"></canvas>
+            </div>
+        </section>
     </div>
 
     <script src="script.js"></script>
